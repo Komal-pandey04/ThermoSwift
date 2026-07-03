@@ -1,0 +1,16 @@
+[
+  {
+    "timestamp": "2026-07-03 21:07:29",
+    "input_value": "30",
+    "from_unit": "Celsius",
+    "output_value": "86.00",
+    "to_unit": "Fahrenheit"
+  },
+  {
+    "timestamp": "2026-07-03 21:07:22",
+    "input_value": "44",
+    "from_unit": "Celsius",
+    "output_value": "111.20",
+    "to_unit": "Fahrenheit"
+  }
+]
